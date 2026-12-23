@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>AioMcp.Plugins.VcsIntelligence.GitHub</RootNamespace>
+        <AssemblyName>AioMcp.Plugins.VcsIntelligence.GitHub</AssemblyName>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <PackageId>AioMcp.Plugins.VcsIntelligence.GitHub</PackageId>
+        <Version>1.0.0</Version>
+        <Title>AIO VCS Intelligence — GitHub</Title>
+        <Description>GitHub extension for AIO VCS Intelligence: repository administration, branch protection, pull requests, Actions, Pages, issues, releases and security capabilities with embedded skills and procedures.</Description>
+        <Authors>aio-plugins</Authors>
+        <Company>aio-mcp</Company>
+        <Product>AIO VCS Intelligence</Product>
+        <PackageTags>aio;mcp;vcs;git;github;pull-requests;actions;pages;plugin;skills</PackageTags>
+        <RepositoryType>git</RepositoryType>
+        <RepositoryUrl>https://github.com/aio-mcp/vcs-intelligence</RepositoryUrl>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <FileVersion>1.0.0.0</FileVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Using Include="System.Text" />
+        <Using Include="System.Text.Json" />
+        <Using Include="System.Text.Json.Nodes" />
+        <Using Include="AIO.Sdk" />
+        <Using Include="AIO.Sdk.Capabilities" />
+        <Using Include="AIO.Sdk.Categories" />
+        <Using Include="AIO.Sdk.Skills" />
+        <Using Include="AioMcp.Plugins.VcsIntelligence.GitHub.Infrastructure" />
+        <Using Include="AioMcp.Plugins.VcsIntelligence.GitHub.Capabilities" />
+        <Using Include="AioMcp.Plugins.VcsIntelligence.GitHub.Skills" />
+        <EmbeddedResource Include="Skills\Content\*.md" />
+        <InternalsVisibleTo Include="AioMcp.Plugins.VcsIntelligence.GitHub.Tests" />
+        <None Include="README.md" Pack="true" PackagePath="\" Link="README.md" />
+        <None Include="aio.plugin.json" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="lib/net10.0" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="AIO.Sdk" Version="0.0.6" />
+    </ItemGroup>
+
+</Project>

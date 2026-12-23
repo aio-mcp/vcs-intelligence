@@ -1,0 +1,44 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <RootNamespace>AioMcp.Plugins.VcsIntelligence</RootNamespace>
+        <AssemblyName>AioMcp.Plugins.VcsIntelligence</AssemblyName>
+        <GenerateDocumentationFile>true</GenerateDocumentationFile>
+        <PackageId>AioMcp.Plugins.VcsIntelligence</PackageId>
+        <Version>1.0.0</Version>
+        <Title>AIO VCS Intelligence</Title>
+        <Description>Version control intelligence for AIO MCP: deterministic Git repository operations, engineering skills, reusable procedures and safety-gated remote synchronisation.</Description>
+        <Authors>aio-plugins</Authors>
+        <Company>aio-mcp</Company>
+        <Product>AIO VCS Intelligence</Product>
+        <PackageTags>aio;mcp;vcs;git;version-control;plugin;skills;procedures;branching;commits;review;release</PackageTags>
+        <RepositoryType>git</RepositoryType>
+        <RepositoryUrl>https://github.com/aio-mcp/vcs-intelligence</RepositoryUrl>
+        <PackageReadmeFile>README.md</PackageReadmeFile>
+        <AssemblyVersion>1.0.0.0</AssemblyVersion>
+        <FileVersion>1.0.0.0</FileVersion>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Remove="extensions\**\*.cs" />
+        <Compile Remove="tests\**\*.cs" />
+        <None Remove="extensions\**\*aio.plugin.json" />
+        <EmbeddedResource Include="Skills\Content\*.md" />
+        <InternalsVisibleTo Include="AioMcp.Plugins.VcsIntelligence.Tests" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <None Include="aio.plugin.json" CopyToOutputDirectory="PreserveNewest" Pack="true" PackagePath="lib/net10.0" />
+        <None Include="README.md" Pack="true" PackagePath="\" Link="README.md" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <Using Include="AIO.Sdk" />
+        <Using Include="System.Text" />
+        <PackageReference Include="AIO.Sdk" Version="0.0.6" />
+    </ItemGroup>
+
+</Project>

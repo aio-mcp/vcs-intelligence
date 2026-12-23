@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AioMcp.Plugins.VcsIntelligence.csproj" />
+  <Project Path="extensions/github/AioMcp.Plugins.VcsIntelligence.GitHub.csproj" />
+  <Project Path="extensions/gitlab/AioMcp.Plugins.VcsIntelligence.GitLab.csproj" />
+  <Project Path="tests/AioMcp.Plugins.VcsIntelligence.Tests/AioMcp.Plugins.VcsIntelligence.Tests.csproj" />
+  <Project Path="tests/AioMcp.Plugins.VcsIntelligence.GitHub.Tests/AioMcp.Plugins.VcsIntelligence.GitHub.Tests.csproj" />
+  <Project Path="tests/AioMcp.Plugins.VcsIntelligence.GitLab.Tests/AioMcp.Plugins.VcsIntelligence.GitLab.Tests.csproj" />
+</Solution>

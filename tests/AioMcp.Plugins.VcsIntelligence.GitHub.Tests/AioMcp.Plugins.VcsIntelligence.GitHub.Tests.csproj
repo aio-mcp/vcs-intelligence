@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <IsPackable>false</IsPackable>
+        <IsTestProject>true</IsTestProject>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Using Include="Xunit" />
+        <Using Include="AIO.Sdk" />
+        <Using Include="AIO.Sdk.Capabilities" />
+        <Using Include="AIO.Sdk.Execution" />
+        <Using Include="System.Text.Json" />
+        <Using Include="System.Text.Json.Nodes" />
+        <Using Include="AioMcp.Plugins.VcsIntelligence.GitHub" />
+        <Using Include="AioMcp.Plugins.VcsIntelligence.GitHub.Infrastructure" />
+        <Using Include="AioMcp.Plugins.VcsIntelligence.GitHub.Capabilities" />
+        <Using Include="AioMcp.Plugins.VcsIntelligence.GitHub.Skills" />
+        <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+        <PackageReference Include="xunit" Version="2.9.3" />
+        <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\..\extensions\github\AioMcp.Plugins.VcsIntelligence.GitHub.csproj" />
+    </ItemGroup>
+
+</Project>
